@@ -1,0 +1,31 @@
+[project]
+name = "invoice-to-excel"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "samyam", email = "samyamshrestha416@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "email-validator>=2.4.0",
+    "fastapi[standard]>=0.167.0",
+    "google-genai>=3.9.0",
+    "openpyxl>=3.1.5",
+    "pwdlib[argon2]>=0.4.2",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyjwt>=2.15.1",
+    "python-dotenv>=1.2.4",
+    "redis>=8.2.0",
+    "sqlalchemy>=2.1.10",
+]
+
+[project.scripts]
+invoice-to-excel = "invoice_to_excel:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
